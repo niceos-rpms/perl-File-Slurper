@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-slurper:perl-file-slurper:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Test::Warnings) >= 0.033"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-Slurper@0.014-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b943f88e326c1fc74b16b136a59cca68120f945fbf0bf3bb316177df252ac82f",
+  "metadata_format": 2,
+  "package_dir": "perl-File-Slurper",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-Slurper.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-Slurper-0.014.tar.gz",
+        "gost12": "94cea922cb326a455248cfcd1826c8622c2d8958f5f398c4815c0b440456c965",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-Slurper-0.014.tar.gz",
+        "remote_url": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.tar.gz",
+        "sha256": "d5a36487339888c3cd758e648160ee1d70eb4153cacbaff57846dbcefb344b0c",
+        "size": 16064,
+        "token": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.tar.gz",
+        "wanted": "File-Slurper-0.014.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.014-1",
+    "gost12": "692cb17e605d00577929d42fb5f7a33cb43b14d044ad6126e8fcfda9f0fe9831",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-File-Slurper",
+    "preprocessed_sha256": "64c076ea12349a27d63f5b948a2b28a83db874873021188c7345e3b175ba55a8",
+    "release": "1",
+    "sha256": "52ef8df0ecec0c22a4e702787cf439039cb473decd8b34137b3878f684c11142",
+    "summary": "Read and write files in one operation",
+    "url": "https://metacpan.org/pod/File::Slurper",
+    "version": "0.014"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "metacpan.org",
+      "www.cpan.org"
+    ]
+  }
+}

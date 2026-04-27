@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/File::Slurper"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Slurper",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Slurper"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.014-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "52ef8df0ecec0c22a4e702787cf439039cb473decd8b34137b3878f684c11142"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b943f88e326c1fc74b16b136a59cca68120f945fbf0bf3bb316177df252ac82f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Slurper@0.014-1",
+      "type": "library",
+      "version": "0.014-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d5a36487339888c3cd758e648160ee1d70eb4153cacbaff57846dbcefb344b0c"
+        }
+      ],
+      "name": "File-Slurper-0.014.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "File-Slurper-0.014.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/File::Slurper"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-File-Slurper",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-File-Slurper"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.014-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "52ef8df0ecec0c22a4e702787cf439039cb473decd8b34137b3878f684c11142"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b943f88e326c1fc74b16b136a59cca68120f945fbf0bf3bb316177df252ac82f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-File-Slurper@0.014-1",
+      "type": "library",
+      "version": "0.014-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

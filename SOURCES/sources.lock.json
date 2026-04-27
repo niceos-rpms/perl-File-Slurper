@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-Slurper-0.014.tar.gz",
+      "gost12": "94cea922cb326a455248cfcd1826c8622c2d8958f5f398c4815c0b440456c965",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-Slurper-0.014.tar.gz",
+      "remote_url": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.tar.gz",
+      "sha256": "d5a36487339888c3cd758e648160ee1d70eb4153cacbaff57846dbcefb344b0c",
+      "size": 16064,
+      "token": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.tar.gz",
+      "wanted": "File-Slurper-0.014.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-Slurper",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.014-1",
+    "name": "perl-File-Slurper",
+    "release": "1",
+    "version": "0.014"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-Slurper.spec",
+    "gost12": "692cb17e605d00577929d42fb5f7a33cb43b14d044ad6126e8fcfda9f0fe9831",
+    "preprocessed_sha256": "64c076ea12349a27d63f5b948a2b28a83db874873021188c7345e3b175ba55a8",
+    "sha256": "52ef8df0ecec0c22a4e702787cf439039cb473decd8b34137b3878f684c11142"
+  }
+}
